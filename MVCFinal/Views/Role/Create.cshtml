@@ -1,0 +1,28 @@
+﻿@model MVC.BLL.ModelVM.RoleVM
+
+@{
+    Layout = "_Layout";
+}
+
+<h4>Create Employee</h4>
+<hr />
+
+<div class="row">
+    <div class="col-md-6">
+        <form asp-action="Create" asp-controller="Role" enctype="multipart/form-data" class="needs-validation">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group mb-3">
+                <label asp-for="RoleName"></label>
+                <input asp-for="RoleName" class="form-control" />
+                <span asp-validation-for="RoleName" class="text-danger"></span>
+            </div>
+
+            <input type="submit" value="Create" class="btn btn-primary mt-2" />
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+}
